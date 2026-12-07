@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AppTierList provides an independent, crowdsourced ranking of iPhone apps by use case. Each app is placed in a tier (S‑F) based on public App Store signals such as ratings, download counts, regional rankings, and update recency. The service offers a public JSON API (https://apptierlist.com/api/v1) and OpenAPI spec, and supplies data under a credit‑required license. It is unaffiliated with Apple and does not sell rankings.
+AppTierList is the free API and MCP server for "best iPhone app for X" answers: apps ranked S to F by the job they do, with the score behind every rank. No key. It tells AI assistants and developers which iPhone app is best for a specific job, sorting apps by what they actually do (sleep tracking, sleep sounds, baby sleep tracking, screenshot stitching and more) and ranking each group S to F from public App Store signals: ratings, rating volume, search rank and update recency. Every rank carries its score breakdown, lists refresh daily, and rankings are never sold. Use it over REST (OpenAPI 3.1) or MCP, with no key.
 
 **Areas:** Company · iOS · Application · Rankings · Data
 
@@ -72,19 +72,34 @@ AppTierList provides an independent, crowdsourced ranking of iPhone apps by use 
 
 Everything profiled for AppTierList is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apptierlist-com/](https://apis.io/providers/apptierlist-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (5)
 
-- [AppTierList API](https://apis.io/apis/apptierlist-com/apptierlist-com-api/) — AppTierList API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+- [AppTierList MCP Server](https://apis.io/apis/apptierlist-com/apptierlist-mcp/) — Remote Streamable HTTP MCP server exposing AppTierList rankings to AI assistants (list, category, app, search, explain, alternatives, compare, changes,…
+- [AppTierList Apps API](https://apis.io/apis/apptierlist-com/apptierlist-com-apps-api/) — The Apps API from AppTierList, for apps.
+- [AppTierList Changes API](https://apis.io/apis/apptierlist-com/apptierlist-com-changes-api/) — The Changes API from AppTierList, for changes.
+- [AppTierList Lists API](https://apis.io/apis/apptierlist-com/apptierlist-com-lists-api/) — The Lists API from AppTierList, for lists.
+- [AppTierList Search API](https://apis.io/apis/apptierlist-com/apptierlist-com-search-api/) — The Search API from AppTierList, for search.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AppTierList Agentic Access](https://apis.io/agentic-access/apptierlist-com/apptierlist-com-agentic-access/)
+
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
-- [PostMcpRequest](https://apis.io/schemas/apptierlist-com/apptierlist-com-post-mcp-request/)
+- [AppEntry](https://apis.io/schemas/apptierlist-com/apptierlist-com-app-entry/)
+- [AppSummary](https://apis.io/schemas/apptierlist-com/apptierlist-com-app-summary/)
+- [Change](https://apis.io/schemas/apptierlist-com/apptierlist-com-change/)
+- [ChangesSummary](https://apis.io/schemas/apptierlist-com/apptierlist-com-changes-summary/)
+- [ListSummary](https://apis.io/schemas/apptierlist-com/apptierlist-com-list-summary/)
+- [Member](https://apis.io/schemas/apptierlist-com/apptierlist-com-member/)
 
 #### JSON-LD (1)
 
@@ -105,42 +120,55 @@ Authentication, trust centre, and vulnerability disclosure.
 - [AppTierList Domain Security](https://apis.io/security/apptierlist-com/apptierlist-com-domain-security/)
 - [AppTierList Vulnerability Disclosure](https://apis.io/security/apptierlist-com/apptierlist-com-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AppTierList Plans Pricing](https://apis.io/plans/apptierlist-com/apptierlist-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [AppTierList Rate Limits](https://apis.io/rate-limits/apptierlist-com/apptierlist-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://apptierlist.com)
-- [Documentation](https://apptierlist.com/api/v1)
+- [Documentation](https://apptierlist.com/agents)
+- [API reference](https://apptierlist.com/api/v1)
 - [Blog](https://apptierlist.com/blog/)
 - [Terms of service](https://apptierlist.com/terms/)
 - [Privacy policy](https://apptierlist.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 48.1** — developing · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 61.7 |
-| Contract quality | 40.7 |
+| Discoverability | 86.7 |
+| Contract quality | 62.8 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 18.3 |
-| Access clarity | 21.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 25.5 |
+| Access clarity | 32.3 |
 
-**Agent readiness 23.8** — agent-aware
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
@@ -154,6 +182,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 

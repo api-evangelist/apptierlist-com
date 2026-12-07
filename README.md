@@ -66,15 +66,37 @@
 
 AppTierList provides an independent, crowdsourced ranking of iPhone apps by use case. Each app is placed in a tier (S‑F) based on public App Store signals such as ratings, download counts, regional rankings, and update recency. The service offers a public JSON API (https://apptierlist.com/api/v1) and OpenAPI spec, and supplies data under a credit‑required license. It is unaffiliated with Apple and does not sell rankings.
 
-**Areas:** Company · iOS · Apps · Ranking · API · Data
+**Areas:** Company · iOS · Application · Rankings · Data
 
 ## AppTierList on APIs.io
 
 Everything profiled for AppTierList is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/apptierlist-com/](https://apis.io/providers/apptierlist-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [AppTierList API](https://apis.io/apis/apptierlist-com/apptierlist-com-api/) — AppTierList API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-06); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostMcpRequest](https://apis.io/schemas/apptierlist-com/apptierlist-com-post-mcp-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Apptierlist Com Context](https://apis.io/jsonld/apptierlist-com/apptierlist-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AppTierList API Rules](https://apis.io/rules/apptierlist-com/apptierlist-com-rules/)
 
 #### Security (2)
 
@@ -95,22 +117,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 15.0** — emerging · rubric 0.28.0 · scored 2026-11-22
+**Kin Score 36.5** — thin · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.0 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 9.5 |
+| Discoverability | 61.7 |
+| Contract quality | 40.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
 | Developer ergonomics | 18.3 |
-| Access clarity | 17.0 |
+| Access clarity | 21.1 |
 
-**Agent readiness 9.2** — agent-aware
+**Agent readiness 23.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
+| Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
@@ -130,10 +152,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/apptierlist-com/](https://apis.io/providers/apptierlist-com/).
 
